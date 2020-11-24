@@ -1,0 +1,17 @@
+== I2C LCD extra IO board ==
+
+=== Description ===
+
+=== Board layout ===
+
+==== Board pinout ====
+
+=== Assembly ===
+
+==== Component List ====
+
+==== Component Placement ====
+
+=== Downloads ===
+
+=== Software Drivers ===

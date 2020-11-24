@@ -1,6 +1,5 @@
 = LCD Library =
 
- == Index ==
 <<toc Home>> 
 
 == Introduction ==
@@ -61,7 +60,7 @@ that the //LCD library// is a "collection" of libraries with the same common int
 hierarchy with a base abstract class - in the technical jargon).
 
 Here is how to use the library for a 4 bit LCD interface:
-{{{
+<code>
 #!c++
 
 #include <LiquidCrystal.h>
@@ -85,14 +84,14 @@ void setup()
   lcd.home ();                   // go home
   lcd.print("Hello, ARDUINO ");  
   lcd.setCursor ( 0, 1 );        // go to the next line
-  lcd.print (" WORLD!");      
+  lcd.print (" WORLD!");
 }
 
 void loop()
 {
 
 }
-}}}
+</code>
 
 Here's of how to use the library for a I2C LCD interface using the I2CLCDextraIO board or similar:
 {{{

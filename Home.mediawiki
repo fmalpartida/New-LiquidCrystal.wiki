@@ -1,6 +1,6 @@
 = LCD Library =
 
-== Index ==
+ == Index ==
 <<toc Home>> 
 
 == Introduction ==
